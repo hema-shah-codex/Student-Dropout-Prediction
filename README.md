@@ -1,42 +1,108 @@
-# Student Dropout Prediction System
+# 🎓 Student Dropout Prediction System
 
-A Machine Learning project using Python and Streamlit to predict student dropout risk.
+An interactive Machine Learning web application that predicts the likelihood of university student dropout using academic, personal and financial information.
 
-## Technologies
+## 🚀 Live Demo
+
+[**Click here to try the Student Dropout Prediction System**](https://student-dropout-prediction-jpmww8zytsybn5mhkppfuq.streamlit.app/)
+
+## 📸 Screenshots
+
+### 1. Student Dashboard
+
+![Student Dashboard](student%20dashboard.jpeg)
+
+### 2. Student Details
+
+![Student Details](student%20details.jpeg)
+
+### 3. Prediction Result
+
+![Prediction Result](prediction%20result.jpeg)
+
+## ✨ Features
+
+- Interactive Streamlit dashboard.
+- Student information input form.
+- Machine Learning-based dropout prediction.
+- Dropout probability displayed in percentage.
+- High Risk / Low Risk classification.
+- Model performance evaluation.
+
+## 🧠 Machine Learning
+
+**Algorithm:** Logistic Regression
+
+**Problem Type:** Binary Classification
+
+**Target Variable:** `dropout`
+
+- `0` = Student continues studies.
+- `1` = Student drops out.
+
+### Dataset
+
+- 12,000 synthetic student records.
+- 23 columns.
+- No missing values.
+- 8 university programs.
+
+The model excludes `student_id`, `final_gpa` and `dropout` from input features to prevent target leakage.
+
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - Scikit-learn
-- Logistic Regression
 - Streamlit
+- Logistic Regression
 
-## Features
-- Student details input
-- Dropout prediction
-- Dropout probability
-- Interactive dashboard
+## ⚙️ Installation and Setup
 
-## Run the project
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/hema-shah-codex/Student-Dropout-Prediction.git
+```
+
+### 2. Open the Project Folder
+
+```bash
+cd Student-Dropout-Prediction
+```
+
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
+### 4. Run the Application
+
+```bash
 streamlit run app.py
+```
 
-## Dataset
-12,000 synthetic student records.
+## 📊 Model Evaluation
 
-## Disclaimer
-For educational purposes only.
+The model is evaluated using the following performance metrics:
 
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
 
+Actual evaluation values are generated when the application runs.
 
-## Screenshots
+## ⚠️ Disclaimer
 
-### Student Dashboard
-![Student Dashboard](student%20dashboard.jpeg)
+This project uses a synthetic dataset created for educational and machine learning practice. Its predictions should not be used to make real-world decisions about students.
 
-### Student Details
-![Student Details](student%20details.jpeg)
+## 👩‍💻 Author
 
-### Prediction Result
-![Prediction Result](prediction%20result.jpeg)
+**Hema Shah**
 
+GitHub: [hema-shah-codex](https://github.com/hema-shah-codex)
+
+**Project Repository:** [Student Dropout Prediction System](https://github.com/hema-shah-codex/Student-Dropout-Prediction)
