@@ -100,6 +100,23 @@ c1, c2, c3 = st.columns(3)
 
 c1.metric("Total Students", "12,000")
 c2.metric("Model Accuracy", f"{accuracy * 100:.2f}%")
+st.subheader("📊 Model Performance")
+
+c1, c2, c3 = st.columns(3)
+
+c1.metric("Precision", f"{precision:.2%}")
+c2.metric("Recall", f"{recall:.2%}")
+c3.metric("F1 Score", f"{f1:.2%}")
+
+st.write("### Confusion Matrix")
+
+cm_df = pd.DataFrame(
+    cm,
+    index=["Actual: Continue", "Actual: Dropout"],
+    columns=["Predicted: Continue", "Predicted: Dropout"]
+)
+
+st.dataframe(cm_df, use_container_width=True)
 c3.metric("Algorithm", "Logistic Regression")
 
 st.divider()
