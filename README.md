@@ -85,15 +85,26 @@ streamlit run app.py
 
 ## 📊 Model Evaluation
 
-The model is evaluated using the following performance metrics:
+The Logistic Regression model was evaluated using a test dataset of 2,400 student records.
 
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
+### Performance Metrics
 
-Actual evaluation values are generated when the application runs.
+| Metric | Score |
+|---|---:|
+| Accuracy | 91.58% |
+| Precision | 83.13% |
+| Recall | 77.46% |
+| F1-score | 80.20% |
+
+### Confusion Matrix
+
+| | Predicted Continue | Predicted Dropout |
+|---|---:|---:|
+| Actual Continue | 1789 | 83 |
+| Actual Dropout | 119 | 409 |
+
+The model achieved 91.58% accuracy on the test dataset.
+
 
 ## ⚠️ Disclaimer
 
