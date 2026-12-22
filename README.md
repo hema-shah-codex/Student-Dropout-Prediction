@@ -34,7 +34,7 @@ For educational purposes only.
 ![Dashboard](dashboard.jpeg)
 
 ### Student Input Form
-![Student Form](student_form.jpeg)
+![Student Form](student details.jpeg)
 
 ### Prediction Result
-![Prediction Result](prediction_result.jpeg)
+![Prediction Result](prediction result.jpeg)
