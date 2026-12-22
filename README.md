@@ -20,6 +20,17 @@ An interactive Machine Learning web application that predicts the likelihood of 
 
 ![Prediction Result](prediction%20result.jpeg)
 
+## 🧪 Prediction Examples
+
+### Low Dropout Risk Prediction
+
+![Low Risk Prediction](low-risk-prediction.jpeg)
+
+### High Dropout Risk Prediction
+
+![High Risk Prediction](high-risk-prediction.jpeg)
+
+
 ## ✨ Features
 
 - Interactive Streamlit dashboard.
