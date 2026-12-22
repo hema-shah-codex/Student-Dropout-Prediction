@@ -69,11 +69,16 @@ def train_model():
 
     model.fit(X_train, y_train)
 
-    accuracy = accuracy_score(
-        y_test, model.predict(X_test)
-    )
+   y_pred = model.predict(X_test)
 
-    return model, X, accuracy
+accuracy = accuracy_score(y_test, y_pred)
+precision = precision_score(y_test, y_pred, zero_division=0)
+recall = recall_score(y_test, y_pred, zero_division=0)
+f1 = f1_score(y_test, y_pred, zero_division=0)
+
+cm = confusion_matrix(y_test, y_pred, labels=[0, 1])
+
+return model, X, accuracy, precision, recall, f1, cm
 
 
 model, X, accuracy = train_model()
