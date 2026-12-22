@@ -26,3 +26,15 @@ streamlit run app.py
 
 ## Disclaimer
 For educational purposes only.
+
+
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.jpeg)
+
+### Student Input Form
+![Student Form](student_form.jpeg)
+
+### Prediction Result
+![Prediction Result](prediction_result.jpeg)
